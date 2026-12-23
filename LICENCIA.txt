@@ -1,0 +1,56 @@
+LICENCIA DE USO DE SECUENCIAS VIVO
+Borrador del 22 de diciembre de 2026
+
+Copyright (c) 2026 Luis Zihan. Todos los derechos reservados.
+
+Al instalar o usar Secuencias Vivo («el programa») aceptas esta licencia.
+Si no estás de acuerdo, no lo instales.
+
+1. LO QUE SÍ PUEDES HACER
+   - Usarlo gratis, en las computadoras que quieras.
+   - Usarlo en ensayos, reuniones, eventos y presentaciones, aunque te paguen
+     por tocar.
+   - Grabar y publicar videos donde aparezca.
+   - Compartir el enlace oficial de descarga.
+   - Cargar tus propios audios, pads, letras y logo. Siguen siendo tuyos.
+
+2. LO QUE NO PUEDES HACER SIN MI PERMISO POR ESCRITO
+   - Venderlo, rentarlo o cobrar por descargarlo, solo o dentro de un paquete.
+   - Presentarlo como tuyo, cambiarle el nombre o quitar el logo LZ, el crédito
+     «Hecho por Luis Zihan» o esta licencia.
+   - Subir copias del instalador a otros sitios. Comparte el enlace oficial.
+   - Distribuir versiones modificadas, o usar su código, diseño o imágenes en
+     otro programa.
+   Cobrar por tu trabajo de instalarlo o enseñar a usarlo sí está permitido,
+   si dejas claro que el programa es gratis y quién lo hizo.
+
+3. DE QUIÉN ES
+   Se te da permiso de uso; no se te vende ni se te cede el programa. El código,
+   el diseño, el nombre y el logo siguen siendo de Luis Zihan. Los apoyos
+   voluntarios no compran derechos sobre él.
+
+4. PARTES DE OTRAS PERSONAS
+   El programa incluye componentes con su propia licencia, que se listan en
+   TERCEROS.txt. Esta licencia no limita los derechos que esas licencias te dan.
+
+5. TUS CANCIONES
+   Tú respondes por tener permiso para usar los audios, letras y acordes que
+   cargues.
+
+6. SIN GARANTÍA
+   El programa se entrega como está. Pruébalo completo antes de usarlo en vivo,
+   guarda copias de tus proyectos y ten un plan de respaldo. En lo que permita
+   la ley, no soy responsable de pérdidas por usarlo, como datos dañados o una
+   presentación interrumpida.
+
+7. SI NO SE RESPETA
+   Si incumples esta licencia, tu permiso de uso termina y debes borrar las
+   copias que tengas. Puedo ejercer las acciones que la ley permite.
+
+8. LEY APLICABLE
+   Se aplican las leyes de México, sin quitarte los derechos que tengas como
+   consumidor. Si una parte de esta licencia no es válida, lo demás sigue
+   vigente.
+
+REAPER es una marca de Cockos Incorporated, que no patrocina ni avala este
+programa. REAPER se instala aparte y tiene su propia licencia.

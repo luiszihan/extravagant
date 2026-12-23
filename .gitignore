@@ -1,0 +1,5 @@
+# El instalador va en Releases, no aquí
+*.exe
+*.zip
+Thumbs.db
+desktop.ini
