@@ -1,4 +1,4 @@
-COMPONENTES DE OTRAS PERSONAS EN SECUENCIAS VIVO
+COMPONENTES DE OTRAS PERSONAS EN EXTRAVAGANT
 
 Python 3.12
   Licencia de la Python Software Foundation. El texto queda en la carpeta
