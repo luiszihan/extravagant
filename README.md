@@ -6,7 +6,7 @@ Controla tus secuencias de REAPER desde el celular y manda letra y acordes a cad
 
 ## Descargar
 
-Entra a [Releases](https://github.com/luiszihan/secuencias-vivo/releases/latest) y baja **Instalar Secuencias Vivo.exe**. Descárgalo solo de aquí o de los enlaces de Luis Zihan.
+Entra a [Releases](https://github.com/luiszihan/secuencias-vivo/releases/latest) y baja **Instalar-Secuencias-Vivo.exe**. Ya trae pads en 12 tonos y voces guía. Descárgalo solo de aquí o de los enlaces de Luis Zihan.
 
 ## Instalar
 
@@ -24,7 +24,8 @@ Pruébalo completo en un ensayo antes de usarlo en vivo.
 - Cambia de canción, repite partes y salta al final desde el celular o la tablet.
 - Avisa con voz a qué parte va la banda.
 - Muestra letra con acordes, solo letra o solo partes en cada dispositivo.
-- Ajusta volúmenes y paneo, y usa tus propios pads.
+- Ajusta volúmenes y paneo.
+- Trae pads en 12 tonos que sirven en mayor y en menor. También puedes cargar los tuyos.
 - Funciona sin internet mientras tocas.
 
 ## Licencia
