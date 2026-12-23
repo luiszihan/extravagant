@@ -5,7 +5,7 @@ Python 3.12
   python/ del programa instalado (LICENSE.txt).
 
 Voces guía
-  Generadas con ElevenLabs (elevenlabs.io) por Luis Zihan.
+  Audios de Luis Zihan. La voz se usa con permiso escrito de su titular.
 
 Pads en 12 tonos
   Originales de Luis Zihan, hechos por síntesis, sin grabaciones ni muestras de otras personas.
