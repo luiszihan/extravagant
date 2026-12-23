@@ -4,6 +4,12 @@ Python 3.12
   Licencia de la Python Software Foundation. El texto queda en la carpeta
   python/ del programa instalado (LICENSE.txt).
 
+Voces guía
+  Generadas con ElevenLabs (elevenlabs.io) por Luis Zihan.
+
+Pads en 12 tonos
+  Originales de Luis Zihan, hechos por síntesis, sin grabaciones ni muestras de otras personas.
+
 Letras Barlow Condensed y JetBrains Mono
   Licencia SIL Open Font 1.1. Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
   Texto completo:
