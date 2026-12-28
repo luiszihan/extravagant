@@ -21,14 +21,18 @@ Windows puede mostrar «Windows protegió su PC», porque el instalador todavía
 
 Esta versión todavía no se ha probado en una Mac. Si algo falla, manda una foto del mensaje por [Facebook](https://www.facebook.com/LuiZihan).
 
-1. Instala REAPER 7.18 o más nuevo desde [su página oficial](https://www.reaper.fm).
-2. Instala Python desde [python.org](https://www.python.org/downloads/macos/). Es gratis y se hace una sola vez.
-3. Baja **Extravagant-para-Mac.zip** de [Releases](https://github.com/luiszihan/extravagant/releases/latest), ábrelo y mueve la carpeta **Extravagant** a tu carpeta Música.
-4. En REAPER: **Actions → Show action list → New action → Load ReaScript**. Elige `secuencias_vivo.lua` dentro de esa carpeta y toca **Run**.
+1. Instala REAPER 7.18 o más nuevo desde [su página oficial](https://www.reaper.fm) y Python desde [python.org](https://www.python.org/downloads/macos/). Cierra REAPER.
+2. Baja **Instalar-Extravagant-Mac.pkg** de [Releases](https://github.com/luiszihan/extravagant/releases/latest) y ábrelo.
+3. La Mac lo bloquea al principio, porque todavía no tiene firma de Apple:
+   - **macOS 14 o anterior:** clic derecho sobre el archivo → **Abrir** → **Abrir**.
+   - **macOS 15 o más nuevo:** Ajustes del Sistema → Privacidad y seguridad → **Abrir de todos modos**.
+4. Sigue los pasos. Al terminar, presiona **Comando + Espacio**, escribe **Extravagant** y ábrelo.
 5. Si la Mac pregunta si Python puede aceptar conexiones, toca **Permitir**.
 6. Pon tu carpeta de canciones y escanea el QR con el celular, en el mismo Wi-Fi.
 
-Las siguientes veces solo abre REAPER y ejecuta esa acción.
+Si el panel no se abre, en REAPER toca **Actions → Show action list → New action → Load ReaScript**, elige `Extravagant para REAPER.lua` y toca **Run**.
+
+¿Prefieres instalarlo a mano? Baja **Extravagant-para-Mac.zip**; trae sus instrucciones.
 
 ## Antes de tocar en vivo
 
