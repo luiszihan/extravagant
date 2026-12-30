@@ -45,6 +45,7 @@ Pruébalo completo en un ensayo antes de usarlo en vivo.
 - Numera solas las partes repetidas: Coro 1º, 2º, 3º.
 - Avisa con voz a qué parte va la banda.
 - Muestra letra con acordes, solo letra o solo partes en cada dispositivo, y avisa a los músicos qué sigue.
+- Marca los cambios de tono de cada canción y avisa a los músicos en pantalla, dos compases antes.
 - Enlaza los celulares Android de tu equipo con [Extravagant Mobile](https://github.com/luiszihan/extravagant-mobile), gratis: repertorio, letra y acordes, también sin internet.
 - Ajusta volúmenes y paneo, con deshacer y rehacer.
 - Trae pads en 12 tonos que sirven en mayor y en menor. También puedes cargar los tuyos. Si dejas uno encendido, cambia al tono de la siguiente canción.
